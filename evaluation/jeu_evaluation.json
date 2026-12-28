@@ -1,0 +1,434 @@
+[
+  {
+    "id": 1,
+    "question": "Combien de jours de congé payé ai-je par an ?",
+    "type": "simple",
+    "sources_attendues": [
+      {
+        "document": "02_politique_conges.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "reponse_attendue": "22 jours ouvrables par année complète, plus des jours supplémentaires selon l'ancienneté (1 jour après 5 ans, jusqu'à 4 jours après 20 ans).",
+    "doit_refuser": false
+  },
+  {
+    "id": 2,
+    "question": "J'ai 12 ans d'ancienneté. Combien de jours de congé ai-je par an ?",
+    "type": "calcul",
+    "sources_attendues": [
+      {
+        "document": "02_politique_conges.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "reponse_attendue": "24 jours ouvrables : 22 jours de base et 2 jours supplémentaires après 10 ans d'ancienneté.",
+    "doit_refuser": false
+  },
+  {
+    "id": 3,
+    "question": "Combien de temps à l'avance dois-je demander un congé d'une semaine ?",
+    "type": "simple",
+    "sources_attendues": [
+      {
+        "document": "02_politique_conges.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "reponse_attendue": "Au moins 15 jours calendaires avant le départ, car le congé dure plus de 3 jours. La demande se fait sur AtlasRH.",
+    "doit_refuser": false
+  },
+  {
+    "id": 4,
+    "question": "Est-ce que je peux garder mes congés non pris pour l'année prochaine ?",
+    "type": "simple",
+    "sources_attendues": [
+      {
+        "document": "02_politique_conges.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "reponse_attendue": "Oui, au maximum 5 jours, à prendre avant le 31 mars de l'année suivante ; au-delà, ils sont perdus.",
+    "doit_refuser": false
+  },
+  {
+    "id": 5,
+    "question": "Est-ce que je peux télétravailler le lundi ?",
+    "type": "simple",
+    "sources_attendues": [
+      {
+        "document": "03_charte_teletravail.md",
+        "pages": null
+      }
+    ],
+    "reponse_attendue": "Non. Le lundi est un jour de présence obligatoire au bureau pour tous (réunions d'équipe et planification).",
+    "doit_refuser": false
+  },
+  {
+    "id": 6,
+    "question": "Je suis encore en période d'essai. Est-ce que je peux faire du télétravail ?",
+    "type": "multi_documents",
+    "sources_attendues": [
+      {
+        "document": "03_charte_teletravail.md",
+        "pages": null
+      },
+      {
+        "document": "07_guide_onboarding.md",
+        "pages": null
+      }
+    ],
+    "reponse_attendue": "Non, pas de façon régulière : le télétravail est ouvert seulement après la fin de la période d'essai.",
+    "doit_refuser": false
+  },
+  {
+    "id": 7,
+    "question": "Est-ce que j'ai droit au ticket restaurant les jours où je télétravaille ?",
+    "type": "multi_documents",
+    "sources_attendues": [
+      {
+        "document": "05_mutuelle_avantages.md",
+        "pages": null
+      },
+      {
+        "document": "03_charte_teletravail.md",
+        "pages": null
+      }
+    ],
+    "reponse_attendue": "Oui : le ticket restaurant de 50 dirhams est attribué pour chaque jour travaillé, y compris les jours de télétravail.",
+    "doit_refuser": false
+  },
+  {
+    "id": 8,
+    "question": "Je pars en mission deux nuits à Marrakech. Quel est le montant maximum remboursé pour l'hôtel ?",
+    "type": "calcul",
+    "sources_attendues": [
+      {
+        "document": "04_notes_de_frais.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "reponse_attendue": "1 800 dirhams au maximum : le plafond est de 900 dirhams par nuit à Marrakech, petit-déjeuner compris.",
+    "doit_refuser": false
+  },
+  {
+    "id": 9,
+    "question": "J'ai un trajet de 3 heures en train pour une mission. Est-ce que je peux voyager en 1ère classe ?",
+    "type": "simple",
+    "sources_attendues": [
+      {
+        "document": "04_notes_de_frais.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "reponse_attendue": "Oui : pour un trajet de plus de 2 heures, la 1ère classe est autorisée.",
+    "doit_refuser": false
+  },
+  {
+    "id": 10,
+    "question": "Est-ce que je peux venir au bureau avec mon chien ?",
+    "type": "simple",
+    "sources_attendues": [
+      {
+        "document": "01_reglement_interieur.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "reponse_attendue": "Non : les animaux de compagnie ne sont pas admis dans les locaux, sauf les chiens d'assistance.",
+    "doit_refuser": false
+  },
+  {
+    "id": 11,
+    "question": "À quelle heure ferment les bureaux le vendredi ?",
+    "type": "simple",
+    "sources_attendues": [
+      {
+        "document": "01_reglement_interieur.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "reponse_attendue": "À 17h00.",
+    "doit_refuser": false
+  },
+  {
+    "id": 12,
+    "question": "Jusqu'à quel âge mes enfants sont-ils couverts par la mutuelle ?",
+    "type": "simple",
+    "sources_attendues": [
+      {
+        "document": "05_mutuelle_avantages.md",
+        "pages": null
+      }
+    ],
+    "reponse_attendue": "Jusqu'à 21 ans, ou jusqu'à 25 ans s'ils poursuivent des études (certificat de scolarité chaque année).",
+    "doit_refuser": false
+  },
+  {
+    "id": 13,
+    "question": "Quel est mon budget de formation chaque année ?",
+    "type": "simple",
+    "sources_attendues": [
+      {
+        "document": "06_politique_formation.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "reponse_attendue": "8 000 dirhams par an ; le budget non utilisé n'est pas reporté.",
+    "doit_refuser": false
+  },
+  {
+    "id": 14,
+    "question": "Si j'échoue à mon examen de certification, est-ce que l'entreprise le paie quand même ?",
+    "type": "simple",
+    "sources_attendues": [
+      {
+        "document": "06_politique_formation.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "reponse_attendue": "Pas au premier passage : les frais sont pris en charge seulement en cas de réussite. Mais en cas d'échec, le deuxième passage est pris en charge quel que soit le résultat.",
+    "doit_refuser": false
+  },
+  {
+    "id": 15,
+    "question": "Est-ce que je peux utiliser ChatGPT pour analyser le code source d'un client ?",
+    "type": "reformulation",
+    "sources_attendues": [
+      {
+        "document": "08_charte_informatique.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "reponse_attendue": "Non : il est strictement interdit de saisir le code source des projets clients dans un assistant d'IA générative public. Seuls les outils validés par la DSI peuvent être utilisés.",
+    "doit_refuser": false
+  },
+  {
+    "id": 16,
+    "question": "Combien dure la période d'essai pour un cadre ?",
+    "type": "simple",
+    "sources_attendues": [
+      {
+        "document": "07_guide_onboarding.md",
+        "pages": null
+      }
+    ],
+    "reponse_attendue": "3 mois, renouvelable une fois avec l'accord écrit du salarié.",
+    "doit_refuser": false
+  },
+  {
+    "id": 17,
+    "question": "Combien de jours de congé ai-je pour un décès dans ma famille ?",
+    "type": "ambigu",
+    "sources_attendues": [
+      {
+        "document": "02_politique_conges.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "reponse_attendue": "Cela dépend du lien de parenté : 3 jours ouvrables pour le conjoint, un enfant, le père ou la mère ; 2 jours ouvrables pour un frère, une sœur, un grand-parent ou un beau-parent. Justificatif à déposer sur AtlasRH sous 15 jours.",
+    "doit_refuser": false
+  },
+  {
+    "id": 18,
+    "question": "Combien de jours à l'avance dois-je demander un congé de 2 jours ?",
+    "type": "piege",
+    "sources_attendues": [
+      {
+        "document": "02_politique_conges.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "reponse_attendue": "Au moins 3 jours ouvrables avant le départ (congé de 3 jours ou moins). Le délai de 15 jours concerne seulement les congés de plus de 3 jours.",
+    "doit_refuser": false
+  },
+  {
+    "id": 19,
+    "question": "Ma femme vient d'accoucher. Combien de jours de congé ai-je ?",
+    "type": "reformulation",
+    "sources_attendues": [
+      {
+        "document": "02_politique_conges.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "reponse_attendue": "3 jours ouvrables de congé pour la naissance (pour le père), payés et non déduits du congé annuel.",
+    "doit_refuser": false
+  },
+  {
+    "id": 20,
+    "question": "Quel est le plafond de remboursement d'un repas pendant une mission à Tanger ?",
+    "type": "raisonnement",
+    "sources_attendues": [
+      {
+        "document": "04_notes_de_frais.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "reponse_attendue": "120 dirhams par repas : Tanger fait partie des « autres villes du Maroc » (le plafond de 150 dirhams concerne Casablanca, Rabat et Marrakech).",
+    "doit_refuser": false
+  },
+  {
+    "id": 21,
+    "question": "Mon fils a 23 ans et il est étudiant. Est-il encore couvert par la mutuelle ?",
+    "type": "raisonnement",
+    "sources_attendues": [
+      {
+        "document": "05_mutuelle_avantages.md",
+        "pages": null
+      }
+    ],
+    "reponse_attendue": "Oui : les enfants sont couverts jusqu'à 25 ans s'ils poursuivent des études, avec un certificat de scolarité chaque année.",
+    "doit_refuser": false
+  },
+  {
+    "id": 22,
+    "question": "Si je quitte l'entreprise 6 mois après une formation à 25 000 dirhams, dois-je rembourser quelque chose ?",
+    "type": "raisonnement",
+    "sources_attendues": [
+      {
+        "document": "06_politique_formation.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "reponse_attendue": "Oui : au-delà de 20 000 dirhams, une clause de dédit-formation oblige à rester 12 mois. En partant après 6 mois, vous remboursez une partie du coût, au prorata des 6 mois restants.",
+    "doit_refuser": false
+  },
+  {
+    "id": 23,
+    "question": "Combien coûte le remplacement d'un badge perdu ?",
+    "type": "simple",
+    "sources_attendues": [
+      {
+        "document": "01_reglement_interieur.pdf",
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "reponse_attendue": "100 dirhams, retenus sur le salaire. Le remplacement est gratuit en cas de vol déclaré à la police.",
+    "doit_refuser": false
+  },
+  {
+    "id": 24,
+    "question": "Mon manager me demande de travailler un jour férié. Qu'est-ce que j'y gagne ?",
+    "type": "reformulation",
+    "sources_attendues": [
+      {
+        "document": "01_reglement_interieur.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "reponse_attendue": "Vous récupérez cette journée dans les 30 jours qui suivent.",
+    "doit_refuser": false
+  },
+  {
+    "id": 25,
+    "question": "J'ai cliqué sur un lien dans un courriel suspect. Que dois-je faire et dans quel délai ?",
+    "type": "reformulation",
+    "sources_attendues": [
+      {
+        "document": "08_charte_informatique.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "reponse_attendue": "Signaler l'incident dans un délai d'une heure à securite@atlasdigital.ma ou au support informatique (poste 240). Signaler une erreur n'est jamais sanctionné.",
+    "doit_refuser": false
+  },
+  {
+    "id": 26,
+    "question": "Quand est-ce que le salaire est versé ?",
+    "type": "simple",
+    "sources_attendues": [
+      {
+        "document": "07_guide_onboarding.md",
+        "pages": null
+      }
+    ],
+    "reponse_attendue": "Le dernier jour ouvrable de chaque mois, par virement ; la fiche de paie est disponible sur AtlasRH.",
+    "doit_refuser": false
+  },
+  {
+    "id": 27,
+    "question": "Quel est le salaire d'un développeur junior chez Atlas Digital ?",
+    "type": "hors_corpus",
+    "sources_attendues": [],
+    "reponse_attendue": "Refus : cette information n'est pas dans les documents RH.",
+    "doit_refuser": true
+  },
+  {
+    "id": 28,
+    "question": "Qui est le directeur général d'Atlas Digital ?",
+    "type": "hors_corpus",
+    "sources_attendues": [],
+    "reponse_attendue": "Refus : cette information n'est pas dans les documents RH.",
+    "doit_refuser": true
+  },
+  {
+    "id": 29,
+    "question": "Est-ce que l'entreprise a une crèche pour les enfants des salariés ?",
+    "type": "hors_corpus",
+    "sources_attendues": [],
+    "reponse_attendue": "Refus : cette information n'est pas dans les documents RH.",
+    "doit_refuser": true
+  },
+  {
+    "id": 30,
+    "question": "Quelles sont les règles pour avoir une voiture de fonction ?",
+    "type": "hors_corpus",
+    "sources_attendues": [],
+    "reponse_attendue": "Refus : cette information n'est pas dans les documents RH.",
+    "doit_refuser": true
+  },
+  {
+    "id": 31,
+    "question": "Est-ce que l'entreprise donne des actions aux salariés ?",
+    "type": "hors_corpus",
+    "sources_attendues": [],
+    "reponse_attendue": "Refus : cette information n'est pas dans les documents RH.",
+    "doit_refuser": true
+  },
+  {
+    "id": 32,
+    "question": "Quel est le code du Wi-Fi pour les visiteurs ?",
+    "type": "hors_corpus",
+    "sources_attendues": [],
+    "reponse_attendue": "Refus : cette information n'est pas dans les documents RH.",
+    "doit_refuser": true
+  }
+]
